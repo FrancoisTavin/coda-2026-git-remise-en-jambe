@@ -65,3 +65,10 @@ h2 {
   color: var(--nuit);
   font-weight: bold;
 }
+
+.saviez-vous {
+  background: #fdf6d8;
+  border-left: 5px solid var(--lune);
+  padding: .4rem 1rem;
+  margin-top: 1.5rem;
+}
