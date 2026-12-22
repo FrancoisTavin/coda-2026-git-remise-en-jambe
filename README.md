@@ -6,6 +6,6 @@ Un petit site HTML/CSS qui sert à se remettre à Git avant la formation.
 
 ## Avant de commencer
 
-Clonez ce dépôt. Pas de fork : dans cette remise en jambe, on ne renvoie rien sur GitHub.
+Clonez ce dépôt. Dans cette remise en jambe, on ne renvoie rien sur GitHub.
 
 Pour voir le site, ouvrez `index.html` dans votre navigateur.
