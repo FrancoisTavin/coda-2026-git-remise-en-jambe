@@ -1,0 +1,67 @@
+:root {
+  --nuit: #263a66;
+  --lune: #f4d35e;
+  --fond: #f3f1ea;
+  --texte: #24262b;
+}
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: Georgia, serif;
+  line-height: 1.6;
+}
+
+header {
+  background: var(--nuit);
+  color: var(--lune);
+  text-align: center;
+  padding: 1.2rem 1rem;
+}
+
+header .site {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+main {
+  max-width: 40rem;
+  margin: 1.5rem auto;
+  padding: 1.5rem 2rem;
+  background: white;
+  border-radius: 6px;
+}
+
+h1 {
+  margin-top: 0;
+  color: var(--nuit);
+}
+
+h2 {
+  border-bottom: 2px solid var(--lune);
+  padding-bottom: .2rem;
+  font-size: 1.2rem;
+}
+
+.infos {
+  color: #66708a;
+  font-size: .95rem;
+}
+
+.couplet {
+  margin: 0 0 1.2rem;
+  padding-left: 1rem;
+  border-left: 3px solid #d9dce6;
+}
+
+.liste li {
+  margin: .3rem 0;
+}
+
+.liste a {
+  color: var(--nuit);
+  font-weight: bold;
+}
